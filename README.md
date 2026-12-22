@@ -42,6 +42,8 @@ python -m csbt.run --data data --strategy baseline --out out
 
 ## 提交
 
+**截止时间：2026-12-25 24:00（北京时间）**
+
 - Fork 后开发，数据、实现、研究各提一个 PR 到 `main`，进阶部分单独一个。
 - 数据文件不进 git，放在你 fork 的 Release 里。
 - 有问题开 Issue。
